@@ -1,9 +1,6 @@
 Here goes all the info on upgrade...
-|- Structure / Upgrade
-    |- what is **upgrade issue, upgrade projects, maintenance**
-    |- Upgrade specific scripts
-    |- And more info!
-|- Bug fix
+* Intro: what is **upgrade issue, upgrade projects, maintenance**
+* Getting started: https://odoo-ps.github.io/psus-process/docs/project/maintenance/upgrade-process-technical#step-by-step-process
 
 # Upgrade Issues
 # Upgrade Projects
