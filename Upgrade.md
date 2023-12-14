@@ -5,10 +5,9 @@ Here goes all the info on upgrade...
     |- And more info!
 |- Bug fix
 
-# Structure / Upgrade
-## Upgrade Issues
-## Upgrade Projects
-## Maintenance
+# Upgrade Issues
+# Upgrade Projects
+# Maintenance
 * Tips and tricks
 * Upgrade Issues
 * * RR
