@@ -1,9 +1,17 @@
 Here goes all the info on upgrade...
-|- Upgrade projects
-    |- Step by step
+|- Structure / Upgrade
+    |- what is **upgrade issue, upgrade projects, maintenance**
     |- Upgrade specific scripts
     |- And more info!
 |- Bug fix
 
-
-Jaja
+# Structure / Upgrade
+## Upgrade Issues
+## Upgrade Projects
+## Maintenance
+* Tips and tricks
+* Upgrade Issues
+* * RR
+* Upgrade Projects
+* Maintenance
+* Step by Step
