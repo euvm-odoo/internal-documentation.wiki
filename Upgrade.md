@@ -8,9 +8,9 @@ Here goes all the info on upgrade...
 # Upgrade Issues
 # Upgrade Projects
 # Maintenance
-* Tips and tricks
-* Upgrade Issues
-* * RR
-* Upgrade Projects
-* Maintenance
-* Step by Step
+## Tips and tricks
+## Upgrade Issues
+### RR
+## Upgrade Projects
+## Maintenance
+## Step by Step
