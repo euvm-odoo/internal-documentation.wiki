@@ -9,3 +9,7 @@ Also, you can know about which tickets you can and cannot work on.
 ## Email Tips and Tricks for better communication
 For more information about how to respond or handle this tickets, what to do when a ticket is a bug, please refer to following document:<br>
 [Email Tips & Tricks](https://docs.google.com/document/d/1-tMnghkAaBSCVO0h9dGu4BVi0BGZi5HKzI1wmR1g50Y/edit#heading=h.rrtiazkiy3vj)
+
+## Subject Matter Experts
+For subject matter experts, refer to this list of people if help needed:
+<br>[Support Resource: Experts, Resource Scheduling](https://docs.google.com/spreadsheets/d/12ObmVnVC8DxUqyje8KPY_vnqkNzlm6u1-mGUu9yUX8c/edit#gid=2096296005)
