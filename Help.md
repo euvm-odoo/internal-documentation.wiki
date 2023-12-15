@@ -1,5 +1,3 @@
-# Help
-
 **Pipe Reviewer: [Piero Calenzani (pca)](https://mail.google.com/mail/u/0/?tf=cm&fs=1&to=pca@odoo.com&hl=en)**
 
 
