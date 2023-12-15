@@ -38,3 +38,34 @@ Customer agrees to maintain and support themselves with any issues. The PSUS tea
 ### Customer/Partner -> Odoo
 The SH project and repo will be hosted under the ownership of Odoo PS which will maintain all aspects of the project and repo. Third party apps can be installed after they passed a [3PA Code Review](), or are one of the following: Shopify/Woocommerce/Magneto connectors.
 
+## 🎫 SPS Related Tickets
+...
+
+## 🆕 New SH Database
+**Who can take?** Anyone
+
+### 1B: SaaS to SH (Odoo Managed)
+Migration from Odoo SaaS to Odoo SH.
+> [!NOTE]
+> Version must be a LTS (Long Term Support) version
+
+1. Take screenshot of user subscription
+2. [Impersonate] the user in [accounts.odoo.com](https://accounts.odoo.com)
+3. Downlaod dump in Profile > My Databases > Download
+4. Rename existing database to free up the domain name
+    
+    E.g. `<existing-name>-move-sh`
+
+5. Disable the database for the subscription
+
+    Ask [Cindey Caine](mailto:cic@odoo.com) or [Jigar Amin](mailto:jam@odoo.com)
+
+6. Follow the steps for [option 1B](./Tech-Support.md) to create a new SH Project
+7. Inisde the Odoo SH project, go to Backups and import the downloaded database
+
+### 1B: New SH (Odoo Managed)
+New SH project wihtout prior SaaS Migration 
+*__Create repo__*
+1. Create a new repo inside of the [Odoo-PS organization](http://github.com/odoo-ps).
+
+    Follow the nomenclature `psus-<companyname>`
