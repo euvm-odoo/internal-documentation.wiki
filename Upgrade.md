@@ -119,24 +119,6 @@ After requesting a database to test your upgrade-specific script, and checking o
 upgrade upgrade --target <target_version> --template <template_id> --contract <client_subscription_code>
 ```
 
-## Access the upgraded DB on the test server
-
-You'll need to gain access to the upgraded DB as well as neutralise it. Neutralised databases disable scheduled actions, outgoing payments and in-app purchases (IAP) as well as setting providers in test mode to make testing and development easier.
-
-While connected to the upgrade test server, access the upgraded database with `psql <new_database_template>`, and run the following commands.
-
-```psql
-UPDATE ir_cron SET active='f';
-UPDATE ir_mail_server SET active='f';
-UPDATE res_users SET login='admin',password='admin',active='t' WHERE id=1;
-UPDATE res_users SET login='admin2',password='admin',active='t' WHERE id=2;
-UPDATE res_users SET login='admin',password=null,active='t',password_crypt='$pbkdf2-sha512$25000$WqsVQiiFkJIyxnjPmTPGGA$wFyWXkZTOzKD5ZXttnJUuaVJJeLiYRpk5Rf06N6QpH8c7KHGof9OSzjlv4EJLi3U.rxe.ag4QuEPSA7oW6F6Bg' WHERE id=1;
-UPDATE res_users SET login='admin2',password=null,active='t',password_crypt='$pbkdf2-sha512$25000$WqsVQiiFkJIyxnjPmTPGGA$wFyWXkZTOzKD5ZXttnJUuaVJJeLiYRpk5Rf06N6QpH8c7KHGof9OSzjlv4EJLi3U.rxe.ag4QuEPSA7oW6F6Bg' WHERE id=2;
-UPDATE ir_config_parameter SET value = '2040-01-01 00:00:00' WHERE key = 'database.expiration_date';
-UPDATE ir_ui_view SET active = 'f' WHERE id in (SELECT id FROM ir_ui_view WHERE  name like '%saas trial assets%');
-DELETE FROM ir_attachment WHERE name like '%assets';
-```
-
 ## How to log notes during the upgrade process?
 
 It’s strongly recommended to write log statements that can help you identify what is happening during the execution of your script. They’re especially useful if the upgrade process fails.
