@@ -27,6 +27,9 @@ It si important to keep in midn the scope of the technical support pipe
 
 Third-party app code review is performed to validate if a third-party app's code follows Odoo's standard and does not interfere with the normal functionality of the database
 
+> [:NOTE]
+> Check the list of approved/rejected apps [here](https://docs.google.com/spreadsheets/d/1oEz2B8mlJFFQYGedOfEgSdw6nCnCCdLQjdJTXgsWTxg/edit#gid=0)
+
 ## ➡️ Repo transfer
 **Who can take?** [Cindey Caine](mailto:cic@odoo.com) and [Jigar Anim](mailto:jam@odoo.com)
 
